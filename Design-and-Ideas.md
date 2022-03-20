@@ -1,4 +1,4 @@
-Things we can purchase:
+# Things we can purchase:
 - Employees: can buy multiple, make you money passively
   - Ex: accountants 
 - Employee Upgrades: apply to employees, specific employee type required for some upgrades
@@ -9,7 +9,16 @@ Things we can purchase:
 - Building: Start in garage, basically a type of upgrade which applies to all workers
   - Increase worker cap?
 
-Prestige:
+# Prestige:
 - Unit is called "Leverage"
 - Use Leverage to do corrupt things
   - Generic corrupt things like "Embezzlement"
+
+# Employee types:
+1. Intern
+1. Secretary
+1. Salesman
+1. Accountant
+1. Coder
+1. Lawyer
+1. CEO
