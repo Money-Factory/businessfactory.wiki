@@ -14,8 +14,10 @@
 - Use Leverage to do corrupt things
   - Generic corrupt things like "Embezzlement"
 
-# Employee types:
+# Employee types and Upgrades:
 1. Intern
+    1. test1
+    1. test2
 1. Factory Worker
 1. Janitor
 1. Manager
