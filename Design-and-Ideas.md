@@ -8,3 +8,8 @@ Things we can purchase:
   - ex: faster computer
 - Building: Start in garage, basically a type of upgrade which applies to all workers
   - Increase worker cap?
+
+Prestige:
+- Unit is called "Leverage"
+- Use Leverage to do corrupt things
+  - Generic corrupt things like "Embezzlement"
