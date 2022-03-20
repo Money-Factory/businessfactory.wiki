@@ -42,7 +42,6 @@
     1. Telephone
     1. Bluetooth Headset
     1. Printer
-    1. 
 1. IT
     1. Deodorant
     1. Pocket Protectors
@@ -52,13 +51,29 @@
 1. Salesman
     1. Commission
     1. Customer Data
-    1. 
+    1. Better Sales Pitch
+    1. Espresso Machine
+    1. Telemarketers 
 1. Accountant
+    1. Calculators
+    1. Spreadsheet software
+    1. Turbo Tax
 1. Lawyer
+    1. Fancy Suits
+    1. Bigger Briefcase
+    1. Shiny Shoes
+    1. Hire Paralegals
+    1. The Constitutions (literally THE constitution) 
 1. CEO
     1. Golf Clubs
     1. Private Jet
+    1. Yacht
+    1. Helicopter
+    1. Rolex
 
 # Evil Upgrades
 1. Experiment on the interns (increase intern productivity) 
 1. Buy cocaine 
+1. Bribe the judge (lawyer evil upgrade)
+1. Lobbying
+1. Add an amendment to exempt us from taxes (lawyer upgrade)
