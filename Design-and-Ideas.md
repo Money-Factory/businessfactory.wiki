@@ -38,8 +38,21 @@
     1. Mini-Fridge
     1. Liquor Cabinet
 1. Secretary
+    1. Calendar
+    1. Telephone
+    1. Bluetooth Headset
+    1. Printer
+    1. 
 1. IT
+    1. Deodorant
+    1. Pocket Protectors
+    1. Ethernet
+    1. Video Games in the Break Room
+    1. Energy Drinks
 1. Salesman
+    1. Commission
+    1. Customer Data
+    1. 
 1. Accountant
 1. Lawyer
 1. CEO
