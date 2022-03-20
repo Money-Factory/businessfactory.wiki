@@ -16,9 +16,12 @@
 
 # Employee types:
 1. Intern
+1. Factory Worker
+1. Janitor
+1. Manager
 1. Secretary
+1. IT
 1. Salesman
 1. Accountant
-1. Coder
 1. Lawyer
 1. CEO
