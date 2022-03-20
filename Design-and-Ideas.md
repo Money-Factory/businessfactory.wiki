@@ -31,14 +31,20 @@
     1. Better Brooms
     1. Trash bags
     1. Robot vacuums
-1. Manager
+1. Manager (joke: Managers do nothing, make a bunch of passive-aggressive joke descriptions of these upgrades)
     1. Clipboards
+    1. Megaphone
+    1. Computer
+    1. Mini-Fridge
+    1. Liquor Cabinet
 1. Secretary
 1. IT
 1. Salesman
 1. Accountant
 1. Lawyer
 1. CEO
+    1. Golf Clubs
+    1. Private Jet
 
 # Evil Upgrades
 1. Experiment on the interns (increase intern productivity) 
