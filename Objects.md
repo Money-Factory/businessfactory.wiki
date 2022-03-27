@@ -1,4 +1,4 @@
-```
+```ts
 interface BigNum {
     // Use the built in big-number type
 }
