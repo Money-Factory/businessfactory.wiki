@@ -1,12 +1,46 @@
-BigNumber: 'infinite' number, to represent Dollars and Leverage. Use rounding here, only need to display like 10 digits at a time
+```
+interface BigNum {
+    // Use the built in big-number type
+}
 
-Inventory: Used to store all upgrades and employees bought
+interface Game {
+    Player: Player;
+    CalcBusiness: (Player) => BigInt;
+}
 
-Employees: can buy multiple
+interface Player {
+    Dollars: BigNum; // Primary Exchange Currency
+    Business: BigNum; // Primary Currency, dollars per second
+    Prestige: BigNum; // Prestige
+    Teams: Team[]; // Generators
+}
 
-Upgrades: apply to employees, specific employee type required for some upgrades
+enum Employee {
+    Accountant,
+    FactoryWorker,
+    CEO
+}
 
-Office Upgrades: increase manual money making. Like Better chair
+enum UpgradeType {
+    Additive,
+    Multiplicative
+}
 
-Building: Start in garage, basically a type of upgrade which applies to all workers
+interface Upgrade {
+    BaseValue: number // Base value of this upgrade
+    Upgrades: Upgrade[] // Upgrades to this upgrade
+    Type: UpgradeType // To add or Multiple in Effect function
+    CalcMetaUpgrades: () => number; // Calculated from BaseValue and Upgrades
+    CalcProduction: (number) => number; // number (+ or *) CalcMetaUpgrades()
+}
 
+interface Team {
+    Type: Employee;
+    Size: number;
+    BaseProduction: number; // constant
+    GrowthRate: number; // constant
+    Upgrades: Upgrade[]; // Multipliers
+    CalcUpgrades: () => number; // Calculated from Upgrades[i].CalcProduction() and BaseProduction 
+    CalcCost: (number) => number; // calc cost for the nth team member
+}
+```
