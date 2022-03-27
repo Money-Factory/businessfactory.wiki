@@ -13,6 +13,7 @@ interface Player {
     Business: BigNum; // Primary Currency, dollars per second
     Prestige: BigNum; // Prestige
     Teams: Team[]; // Generators
+    OfficeUpgrades: Upgrade[]; // Upgrade which applies to the manual tapping
 }
 
 enum Employee {
@@ -26,7 +27,14 @@ enum UpgradeType {
     Multiplicative
 }
 
+enum PurchaseState {
+    Available,
+    Locked,
+    Purchased
+}
+
 interface Upgrade {
+    PurchaseState: PurchaseState
     BaseValue: number // Base value of this upgrade
     Upgrades: Upgrade[] // Upgrades to this upgrade
     Type: UpgradeType // To add or Multiple in Effect function
@@ -39,7 +47,7 @@ interface Team {
     Size: number;
     BaseProduction: number; // constant
     GrowthRate: number; // constant
-    Upgrades: Upgrade[]; // Multipliers
+    Upgrades: Upgrade[]; // Constant array Multipliers
     CalcProduction: () => number; // Calculated from BaseProduction, GrowthRate, and Upgrades[i].CalcProduction()  
     CalcCost: (number) => number; // calc cost for the nth team member
 }
