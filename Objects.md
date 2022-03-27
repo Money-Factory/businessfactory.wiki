@@ -40,7 +40,7 @@ interface Team {
     BaseProduction: number; // constant
     GrowthRate: number; // constant
     Upgrades: Upgrade[]; // Multipliers
-    CalcUpgrades: () => number; // Calculated from Upgrades[i].CalcProduction() and BaseProduction 
+    CalcProduction: () => number; // Calculated from BaseProduction, GrowthRate, and Upgrades[i].CalcProduction()  
     CalcCost: (number) => number; // calc cost for the nth team member
 }
 ```
